@@ -6,8 +6,8 @@ import { RestoreBar, StorageNote } from "@/RestoreBar"
 import { takeHandoff } from "@/handoff"
 import { exposeForTests } from "@/testHook"
 
-/** The user's templates: the backend's; in the browser tests' build, kept in memory so they need no backend. */
-const templateStore = import.meta.env.MODE === "e2e" ? memoryTemplateStore() : httpTemplateStore()
+/** The user's templates: the backend's (under the app's base); in the browser tests' build, kept in memory so they need no backend. */
+const templateStore = import.meta.env.MODE === "e2e" ? memoryTemplateStore() : httpTemplateStore(`${import.meta.env.BASE_URL}api`)
 
 const THEME = "structura:theme"
 

@@ -9,7 +9,7 @@ import { wordOverHttp } from "@/wordOverHttp"
 export default function MarkushApp() {
   return (
     <EditorPage storageKey={MARKUSH} what="通式">
-      {({ ref, ...props }) => <MarkushEditor ref={ref} {...props} fillVariables={fillOverHttp} wordExport={wordOverHttp} onOpenCompound={(document) => openWith("/", document)} />}
+      {({ ref, ...props }) => <MarkushEditor ref={ref} {...props} fillVariables={fillOverHttp} wordExport={wordOverHttp} onOpenCompound={(document) => openWith(import.meta.env.BASE_URL, document)} />}
     </EditorPage>
   )
 }

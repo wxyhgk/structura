@@ -2,14 +2,34 @@ import path from 'node:path'
 import { structuraAi } from '@structura/ai/server'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { defaultClientConditions, defineConfig, loadEnv } from 'vite'
+import { defaultClientConditions, defineConfig, loadEnv, type Plugin } from 'vite'
 import { structuraWord } from './backend/src/word.ts'
+
+/**
+ * The API under the app's base: run at another base (the Studio serves it at /studio-apps/structura/), the pages ask
+ * `<base>api/…`, answered as `/api/…` by the plugins and the backend's proxy below. First of the plugins, so it is
+ * before their middlewares.
+ */
+function apiUnderBase(): Plugin {
+  return {
+    name: 'structura-api-under-base',
+    configureServer(server) {
+      const base = server.config.base
+      if (base === '/') return
+      server.middlewares.use((request, _response, next) => {
+        if (request.url?.startsWith(`${base}api/`)) request.url = request.url.slice(base.length - 1)
+        next()
+      })
+    },
+  }
+}
 
 export default defineConfig(({ mode }) => ({
   // "AI 填写" runs on this server, with its settings and keys from .env.local or the environment
   // (AI_PROVIDER, ANTHROPIC_*, OPENAI_*); the browser never sees them. So does 导出 Word with
   // editable ChemDraw objects, through chem2office on this machine (CHEM2OFFICE_DIR, CHEM2OFFICE_PYTHON).
   plugins: [
+    apiUnderBase(),
     react(),
     tailwindcss(),
     structuraAi(loadEnv(mode, import.meta.dirname, ['AI_', 'ANTHROPIC_', 'OPENAI_'])),

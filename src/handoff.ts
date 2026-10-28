@@ -33,7 +33,7 @@ export function sweepHandoffs(store: Storage = localStorage, now = Date.now()) {
   for (const { key } of waiting.sort((a, b) => b.at - a.at).slice(WAIT_COUNT)) store.removeItem(key)
 }
 
-/** Opens `page` (e.g. "/markush.html") in a new tab with this document to start from. */
+/** Opens `page` (e.g. `${BASE_URL}markush.html`) in a new tab with this document to start from. */
 export function openWith(page: string, document: string) {
   const id = crypto.randomUUID()
   try {

@@ -1,7 +1,7 @@
 import type { WordExport } from '@structura/markush-page'
 
-/** This app's own server (the dev and preview servers' structuraWord plugin, backend/src/word.ts). */
-const WORD_PATH = '/api/word'
+/** This app's own server (the dev and preview servers' structuraWord plugin, backend/src/word.ts), under the app's base. */
+const WORD_PATH = `${import.meta.env.BASE_URL}api/word`
 
 /** What the server said went wrong, or a plain account of the answer. */
 async function failureOf(response: Response): Promise<string> {

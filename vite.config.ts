@@ -44,9 +44,9 @@ export default defineConfig(({ mode }) => ({
     // The workspace packages (@structura/*) are used from their TypeScript sources, not a built dist/.
     conditions: ['structura-source', ...defaultClientConditions],
   },
-  // Two pages: drawing (index.html) and 通式 (markush.html).
+  // Three pages: drawing (index.html), 通式 (markush.html), and a structure in an article of the Studio (block.html).
   build: {
-    rollupOptions: { input: { main: path.resolve(import.meta.dirname, 'index.html'), markush: path.resolve(import.meta.dirname, 'markush.html') } },
+    rollupOptions: { input: { main: path.resolve(import.meta.dirname, 'index.html'), markush: path.resolve(import.meta.dirname, 'markush.html'), block: path.resolve(import.meta.dirname, 'block.html') } },
   },
   // Agent worktrees live under .claude/; their edits must not reload this app's pages.
   server: {

@@ -1,5 +1,5 @@
 import type { Drawing } from "@structura/core/types"
-import type { Repeat } from "@structura/markush"
+import type { Repeat } from "@structura/core/markush"
 import { closureText, describeAlternative, provisoText } from "./describe.ts"
 import { variableNames } from "./variableNames.ts"
 

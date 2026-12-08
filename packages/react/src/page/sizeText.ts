@@ -1,5 +1,5 @@
 import type { LibrarySize } from "@structura/markush"
-import { choiceName, repeatSkipText, repeatStraddleText } from "../editor/markush/describe.ts"
+import { choiceName, repeatSkipText, repeatStraddleText } from "@structura/markush"
 
 /** A count as people read it: 1 234, or 2.3 × 10⁶ once it is large. */
 export function countText(count: number): string {

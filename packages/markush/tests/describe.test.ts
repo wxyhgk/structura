@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import test from "node:test"
-import { describeAlternative } from "../../../src/editor/markush/describe.ts"
+import { describeAlternative } from "../src/describe.ts"
 
 test("alternatives read the way a claim puts them", () => {
   assert.equal(describeAlternative({ kind: "label", text: "CN" }), "CN")

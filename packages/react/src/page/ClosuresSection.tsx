@@ -2,7 +2,7 @@ import { useState } from "react"
 import { alternativesFromText, type RingClosure, type Variable } from "@structura/markush"
 import type { Run } from "@structura/engine"
 import { Button } from "../components/ui/button.tsx"
-import { closureText } from "../editor/markush/describe.ts"
+import { closureText } from "@structura/markush"
 import { composing } from "../editor/input/ime.ts"
 
 const FIELD = "h-6 rounded-sm border border-(--c-d0d0d0) bg-(--c-ffffff) px-1 text-[12px] outline-none focus:border-(--c-1a73e8)"

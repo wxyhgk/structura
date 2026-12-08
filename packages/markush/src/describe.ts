@@ -1,5 +1,7 @@
 import { displayFormula } from "@structura/core/formula"
-import { type Alternative, type BridgeName, type Choice, fragmentFormula, type GroupClass, type Proviso, type RepeatSkip, type RepeatStraddle, REPRESENTATIVES, type RingClosure, sizeUnitOf } from "@structura/markush"
+import { type Alternative, type BridgeName, type Choice, fragmentFormula, type GroupClass, type Proviso, type RingClosure, sizeUnitOf } from "@structura/core/markush"
+import type { RepeatSkip, RepeatStraddle } from "./repeats.ts"
+import { REPRESENTATIVES } from "./representatives.ts"
 
 // Generic-formula wording for the editor: class, ring and representative names in Chinese.
 

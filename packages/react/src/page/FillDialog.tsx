@@ -5,7 +5,7 @@ import { Button } from "../components/ui/button.tsx"
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "../components/ui/dialog.tsx"
 import type { Run } from "@structura/engine"
 import { useOverlayMark } from "../editor/input/overlays.ts"
-import { describeAlternative } from "../editor/markush/describe.ts"
+import { describeAlternative } from "@structura/markush"
 import { useFill, type FillVariables } from "./useFill.ts"
 
 /**

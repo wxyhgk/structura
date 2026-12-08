@@ -1,4 +1,6 @@
-import { alternativesOf, type Attachment, linkerNames, nestedVariables, ringNames, type SiteKind, type Variable, variableLabels } from "@structura/markush"
+import { alternativesOf, type Attachment, nestedVariables, type Variable } from "@structura/core/markush"
+import { variableLabels } from "./queries.ts"
+import { linkerNames, ringNames, type SiteKind } from "./sites.ts"
 import type { Molecule } from "@structura/core/types"
 
 /** The variables a formula has to show, and where each one stands. */

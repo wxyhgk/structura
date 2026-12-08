@@ -1,5 +1,5 @@
 import type { Alternative, Template, TemplateSite } from "@structura/markush"
-import { describeAlternative } from "../../editor/markush/describe.ts"
+import { describeAlternative } from "@structura/markush"
 
 // Finding templates in the library: by what they are called, by where they can stand, and
 // on which shelf they sit. Pure, so the picker and the library panel show the same.

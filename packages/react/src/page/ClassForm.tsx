@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Button } from "../components/ui/button.tsx"
 import { type Alternative, alternativeProblem, GROUP_CLASSES, type GroupClass, type SizeUnit, sizeUnitOf } from "@structura/markush"
-import { CLASS_NAMES } from "../editor/markush/describe.ts"
+import { CLASS_NAMES } from "@structura/markush"
 
 /** Classes that are rings, whose size a claim may give in carbons or in ring members. */
 const RING_CLASSES = new Set<GroupClass>(["cycloalkyl", "heterocycloalkyl", "aryl", "heteroaryl", "arylene", "heteroarylene"])

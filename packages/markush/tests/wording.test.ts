@@ -1,8 +1,8 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import type { Alternative, Choice, Proviso, RepeatSkip, RepeatStraddle, RingClosure } from "@structura/markush"
-import { BRIDGE_NAMES, CLASS_NAMES, choiceName, closureText, describeAlternative, provisoText, repeatSkipText, repeatStraddleText } from "../../../src/editor/markush/describe.ts"
-import { variableNames } from "../../../src/editor/markush/variableNames.ts"
+import { BRIDGE_NAMES, CLASS_NAMES, choiceName, closureText, describeAlternative, provisoText, repeatSkipText, repeatStraddleText } from "../src/describe.ts"
+import { variableNames } from "../src/variableNames.ts"
 import { build, label } from "@structura/testkit"
 
 // The generic-formula wording that the 通式 page, the exports and the editor all print: pinned

@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import test from "node:test"
 import type { Enumeration } from "@structura/markush"
 import { emptyMolecule } from "@structura/core/molecule"
-import { choiceName } from "../../src/editor/markush/describe.ts"
+import { choiceName } from "@structura/markush"
 import { notesOf, runNotes } from "../../src/page/notes.ts"
 
 const label = (text: string) => ({ kind: "label" as const, text })

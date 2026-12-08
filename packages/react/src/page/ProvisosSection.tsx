@@ -2,7 +2,7 @@ import { useState } from "react"
 import { type Alternative, alternativesOf, type Proviso, type Variable } from "@structura/markush"
 import type { Run } from "@structura/engine"
 import { Button } from "../components/ui/button.tsx"
-import { describeAlternative, provisoText } from "../editor/markush/describe.ts"
+import { describeAlternative, provisoText } from "@structura/markush"
 
 const FIELD = "h-6 rounded-sm border border-(--c-d0d0d0) bg-(--c-ffffff) px-1 text-[12px] outline-none focus:border-(--c-1a73e8)"
 

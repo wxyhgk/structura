@@ -5,7 +5,7 @@ import { STRUCTURE_PATH, type StructureEvent, type StructureRequest } from "@str
  * the API key) and hands back each event of the answer as its line arrives.
  */
 export async function recognizeOverHttp(request: StructureRequest, onEvent: (event: StructureEvent) => void, signal: AbortSignal): Promise<void> {
-  // Under the app's base (the Studio serves it at /studio-apps/structura/).
+  // Under the app's base (RetainNote serves it at /retainnote-apps/structura/).
   const response = await fetch(import.meta.env.BASE_URL + STRUCTURE_PATH.slice(1), { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(request), signal })
   if (!response.body || !/json/.test(response.headers.get("content-type") ?? "")) {
     onEvent({ type: "result", result: { ok: false, error: `服务器没有提供识别接口（${response.status}）。请用 npm run dev 或 npm run preview 启动。` } })

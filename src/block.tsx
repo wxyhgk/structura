@@ -6,12 +6,12 @@ import "./page.css"
 import rdkitWasm from "@rdkit/rdkit/RDKit_minimal.wasm?url"
 import { configureRDKit } from "chem-structura"
 import { BlockEditor, BlockProblem } from "@/BlockEditor"
-import { openBlock, type StudioBlock } from "@/blockWriter"
+import { openBlock, type RetainNoteBlock } from "@/blockWriter"
 
-// The page of a ```structura block in an article of the Studio (block.html): RDKit from the app's own build.
+// The page of a ```structura block in an article of RetainNote (block.html): RDKit from the app's own build.
 configureRDKit({ wasmUrl: rdkitWasm })
 
-const block = (window as unknown as { studio?: { block: StudioBlock } }).studio?.block
+const block = (window as unknown as { retainnote?: { block: RetainNoteBlock } }).retainnote?.block
 const root = createRoot(document.getElementById("root")!)
 const show = (page: ReactNode) => root.render(<StrictMode>{page}</StrictMode>)
 

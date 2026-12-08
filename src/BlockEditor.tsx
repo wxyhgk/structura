@@ -1,16 +1,16 @@
 import { useEffect, useRef, useState } from "react"
 import { Editor, type EditorHandle } from "chem-structura"
 import { recognizeOverHttp } from "@/recognizeOverHttp"
-import { SETTLE, blockWriter, type StudioBlock } from "@/blockWriter"
+import { SETTLE, blockWriter, type RetainNoteBlock } from "@/blockWriter"
 
-export type { StudioBlock } from "@/blockWriter"
+export type { RetainNoteBlock } from "@/blockWriter"
 
 /**
- * A structure in an article of the Studio (its ```structura block, apps/structura in the blog): drawn from the block's
+ * A structure in an article of RetainNote (its ```structura block, apps/structura in the blog): drawn from the block's
  * state (a Structura document) and written back as it changes, its SVG kept as the block's picture for the blog.
- * Without a Studio around it (`block` undefined) it is an empty drawing.
+ * Without RetainNote around it (`block` undefined) it is an empty drawing.
  */
-export function BlockEditor({ block, initial }: { block?: StudioBlock; initial?: string }) {
+export function BlockEditor({ block, initial }: { block?: RetainNoteBlock; initial?: string }) {
   const editor = useRef<EditorHandle>(null)
   const [writer] = useState(() => (block ? blockWriter(block) : null))
   // What is still waiting goes out when the page is hidden or closed, or the editor goes away.

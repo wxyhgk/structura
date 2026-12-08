@@ -1,7 +1,7 @@
 import { readDocument } from "chem-structura/core"
 
-/** What the Studio gives a page showing a block of one of its articles (`studio.block`): the block's state, changed, and its picture kept. */
-export type StudioBlock = {
+/** What RetainNote gives a page showing a block of one of its articles (`retainnote.block`): the block's state, changed, and its picture kept. */
+export type RetainNoteBlock = {
   get(): Promise<{ state: string; meta: string } | null>
   set(state: string): Promise<boolean>
   picture(data: string, type?: string): Promise<string>
@@ -11,13 +11,13 @@ export type StudioBlock = {
 export const SETTLE = 400
 
 /**
- * What to open for the block the Studio gave: its state as the drawing to start from (none: an
+ * What to open for the block RetainNote gave: its state as the drawing to start from (none: an
  * empty block), or why it is not opened. A block that could not be read, or whose state is not a
  * Structura document, is never opened: the editor would start empty and its first write would
  * put an empty drawing over what the block holds.
  */
-export async function openBlock(block: StudioBlock): Promise<{ initial?: string } | { problem: string }> {
-  let asked: Awaited<ReturnType<StudioBlock["get"]>>
+export async function openBlock(block: RetainNoteBlock): Promise<{ initial?: string } | { problem: string }> {
+  let asked: Awaited<ReturnType<RetainNoteBlock["get"]>>
   try {
     asked = await block.get()
   } catch (error) {
@@ -38,7 +38,7 @@ type Change = { document: string; picture: () => string | undefined }
  * so the last change is not lost with the timer. The picture is taken when the write is sent,
  * while the editor is still there.
  */
-export function blockWriter(block: StudioBlock, settle = SETTLE) {
+export function blockWriter(block: RetainNoteBlock, settle = SETTLE) {
   let waiting: Change | undefined
   let timer: ReturnType<typeof setTimeout> | undefined
   const flush = async () => {

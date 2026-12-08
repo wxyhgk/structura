@@ -1,8 +1,8 @@
 import { expect, test, type Page } from "@playwright/test"
 import { canvasCentre } from "./support.ts"
 
-// The page of a ```structura block in an article of the Studio (block.html), with a stand-in
-// for the Studio's studio.block that records what the page writes back.
+// The page of a ```structura block in an article of RetainNote (block.html), with a stand-in
+// for RetainNote's retainnote.block that records what the page writes back.
 
 type Written = { sets: string[]; pictures: string[] }
 
@@ -12,7 +12,7 @@ async function openBlock(page: Page, state: string | null) {
     const written: Written = { sets: [], pictures: [] }
     Object.assign(window, {
       written,
-      studio: {
+      retainnote: {
         block: {
           get: () => (given == null ? Promise.reject(new Error("offline")) : Promise.resolve({ state: given, meta: "" })),
           set: (next: string) => (written.sets.push(next), Promise.resolve(true)),
@@ -47,7 +47,7 @@ test("the last change goes out when the page is hidden, before the drawing has b
   await page.mouse.click(centre.x, centre.y)
   await expect(page.getByTestId("formula")).toHaveText("C₆H₆")
   expect((await written(page)).sets).toEqual([])
-  // The Studio closing the block: the page is hidden well before the 400 ms are up.
+  // RetainNote closing the block: the page is hidden well before the 400 ms are up.
   await page.evaluate(() => window.dispatchEvent(new Event("pagehide")))
   await expect.poll(async () => (await written(page)).sets.length).toBe(1)
   const sent = await written(page)

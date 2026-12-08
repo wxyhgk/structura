@@ -1,12 +1,12 @@
 import assert from "node:assert/strict"
 import { mock, test } from "node:test"
 import { emptyDrawing, toDocument } from "chem-structura/core"
-import { blockWriter, openBlock, type StudioBlock } from "@/blockWriter"
+import { blockWriter, openBlock, type RetainNoteBlock } from "@/blockWriter"
 
 /** A block that records what is written to it. */
-function recording(get: StudioBlock["get"] = async () => null) {
+function recording(get: RetainNoteBlock["get"] = async () => null) {
   const calls: string[] = []
-  const block: StudioBlock = {
+  const block: RetainNoteBlock = {
     get,
     set: async (state) => (calls.push(`set ${state}`), true),
     picture: async (data) => (calls.push(`picture ${data}`), "url"),

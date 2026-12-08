@@ -6,7 +6,7 @@ import { defaultClientConditions, defineConfig, loadEnv, type Plugin } from 'vit
 import { structuraWord } from './backend/src/word.ts'
 
 /**
- * The API under the app's base: run at another base (the Studio serves it at /studio-apps/structura/), the pages ask
+ * The API under the app's base: run at another base (RetainNote serves it at /retainnote-apps/structura/), the pages ask
  * `<base>api/…`, answered as `/api/…` by the plugins and the backend's proxy below. First of the plugins, so it is
  * before their middlewares.
  */
@@ -44,7 +44,7 @@ export default defineConfig(({ mode }) => ({
     // The workspace packages (@structura/*) are used from their TypeScript sources, not a built dist/.
     conditions: ['structura-source', ...defaultClientConditions],
   },
-  // Three pages: drawing (index.html), 通式 (markush.html), and a structure in an article of the Studio (block.html).
+  // Three pages: drawing (index.html), 通式 (markush.html), and a structure in an article of RetainNote (block.html).
   build: {
     rollupOptions: { input: { main: path.resolve(import.meta.dirname, 'index.html'), markush: path.resolve(import.meta.dirname, 'markush.html'), block: path.resolve(import.meta.dirname, 'block.html') } },
   },

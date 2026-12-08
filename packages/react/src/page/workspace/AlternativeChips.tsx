@@ -1,6 +1,6 @@
 import { BookmarkPlus } from "lucide-react"
 import type { Alternative } from "@structura/markush"
-import { MoleculeThumb } from "../../editor/common/MoleculeThumb.tsx"
+import { MoleculeThumb } from "../../doorUi.ts"
 import { describeAlternative } from "@structura/markush"
 
 /**

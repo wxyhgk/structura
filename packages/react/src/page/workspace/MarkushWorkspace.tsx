@@ -1,5 +1,5 @@
 import { useRef, useState, type ReactNode } from "react"
-import { useLayoutContext } from "../../editor/shell/layout.ts"
+import { useLayoutContext } from "../../door.ts"
 import { ConstraintsPane } from "./ConstraintsPane.tsx"
 import { ResultsPane } from "./ResultsPane.tsx"
 import type { WorkspaceProps } from "./types.ts"

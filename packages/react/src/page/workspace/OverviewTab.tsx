@@ -1,6 +1,6 @@
 import { useState } from "react"
 import type { Drawing } from "@structura/core/types"
-import type { Run } from "@structura/engine"
+import type { Run } from "../../door.ts"
 import { openPositions } from "@structura/markush"
 import { repeatSkipText } from "@structura/markush"
 import { LibrarySizeLine } from "../LibrarySizeLine.tsx"

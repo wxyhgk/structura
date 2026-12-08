@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react"
-import { failure } from "../../editor/browser.ts"
-import { useSave } from "../../editor/save.ts"
+import { failure } from "../../door.ts"
+import { useSave } from "../../door.ts"
 import { downloadCompoundTable, downloadCsv, downloadSdf, downloadSmiles, downloadTableCdxml, downloadWord, exportNote } from "../exportRows.ts"
 import { runNotes } from "../notes.ts"
 import { generationOf } from "../generation.ts"

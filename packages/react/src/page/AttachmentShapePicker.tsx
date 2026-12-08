@@ -1,8 +1,8 @@
 import type { Attachment, AttachmentShape } from "@structura/markush"
 import type { Bracket, Molecule } from "@structura/core/types"
 import { attachmentShape } from "@structura/core/draw"
-import type { Run } from "@structura/engine"
-import { CUSTOM_HINT, SHAPE_NAMES, shapeChoices } from "../editor/markush/attachmentShapes.ts"
+import type { Run } from "../door.ts"
+import { CUSTOM_HINT, SHAPE_NAMES, shapeChoices } from "../door.ts"
 
 /**
  * "画法：自动 / 直线 / 椭圆 / 弧线 (/ 括号) / 自定义": how one variable attachment is drawn.

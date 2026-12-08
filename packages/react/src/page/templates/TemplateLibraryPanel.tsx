@@ -4,7 +4,7 @@ import { PaneHeader } from "../workspace/PaneHeader.tsx"
 import { SaveTemplateForm } from "./SaveTemplateForm.tsx"
 import { filterTemplates, groupTemplates, inList, SITE_NAMES } from "./templateSearch.ts"
 import { TemplateRow } from "./TemplateRow.tsx"
-import { OFFLINE_NOTE, type Templates } from "../../editor/templates/useTemplates.ts"
+import { OFFLINE_NOTE, type Templates } from "../../door.ts"
 
 const ACTION = "rounded-sm border border-(--c-d0d0d0) bg-(--c-ffffff) px-2 py-0.5 text-(--c-333333) hover:bg-(--c-f3f3f3) disabled:text-(--c-aaaaaa) disabled:hover:bg-(--c-ffffff)"
 

@@ -1,7 +1,7 @@
 import type { Drawing, Molecule } from "@structura/core/types"
-import type { Run } from "@structura/engine"
-import type { GuideTopic } from "../../guide/index.ts"
-import type { Templates } from "../../editor/templates/useTemplates.ts"
+import type { Run } from "../../door.ts"
+import type { GuideTopic } from "../../doorUi.ts"
+import type { Templates } from "../../door.ts"
 import type { WordExport } from "../wordExport.ts"
 
 /** What every pane of the generic-formula workspace works from: the one document, and the way to change it. */

@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { Button } from "../components/ui/button.tsx"
+import { Button } from "../doorUi.ts"
 import { type Alternative, alternativeProblem, GROUP_CLASSES, type GroupClass, type SizeUnit, sizeUnitOf } from "@structura/markush"
 import { CLASS_NAMES } from "@structura/markush"
 

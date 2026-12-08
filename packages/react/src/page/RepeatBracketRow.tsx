@@ -1,8 +1,8 @@
 import { useState } from "react"
 import type { RepeatSkip, RepeatStraddle } from "@structura/markush"
 import type { Bracket } from "@structura/core/types"
-import type { Run } from "@structura/engine"
-import { bracketCountOf, type CountDraft } from "../editor/markush/bracketCount.ts"
+import type { Run } from "../door.ts"
+import { bracketCountOf, type CountDraft } from "../door.ts"
 import { repeatSkipText, repeatStraddleText } from "@structura/markush"
 
 const FIELD = "h-6 rounded border border-(--c-d0d0d0) bg-(--c-ffffff) px-1 text-center text-[12px] outline-none focus:border-(--c-1a73e8)"

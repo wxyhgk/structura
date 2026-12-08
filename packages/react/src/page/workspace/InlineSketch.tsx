@@ -1,10 +1,10 @@
 import { useCallback, useState, type KeyboardEvent } from "react"
 import type { Molecule } from "@structura/core/types"
 import type { SiteKind } from "@structura/markush"
-import { sketchedPiece } from "@structura/engine"
-import { Button } from "../../components/ui/button.tsx"
+import { sketchedPiece } from "../../door.ts"
+import { Button } from "../../doorUi.ts"
 import { SaveTemplateForm } from "../templates/SaveTemplateForm.tsx"
-import type { Templates } from "../../editor/templates/useTemplates.ts"
+import type { Templates } from "../../door.ts"
 import { SketchPad } from "../SketchPad.tsx"
 import { PaneHeader } from "./PaneHeader.tsx"
 

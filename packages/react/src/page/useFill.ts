@@ -1,7 +1,7 @@
 import { useRef, useState } from "react"
 import { requestFor, reviewAnswer, type FillRequest, type FillResult, type Review } from "@structura/ai"
 import type { Drawing } from "@structura/core/types"
-import { failure } from "../editor/browser.ts"
+import { failure } from "../door.ts"
 
 /** How the host reaches the model: the editor hands it the request and checks what comes back. */
 export type FillVariables = (request: FillRequest) => Promise<FillResult>

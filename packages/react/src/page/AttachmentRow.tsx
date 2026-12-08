@@ -2,7 +2,7 @@ import { useMemo, useState } from "react"
 import { type Attachment, openPositions, type Repeat } from "@structura/markush"
 import { bracketInto } from "@structura/core/drawing"
 import type { Drawing } from "@structura/core/types"
-import type { Run } from "@structura/engine"
+import type { Run } from "../door.ts"
 import { AttachmentShapePicker } from "./AttachmentShapePicker.tsx"
 import { widerSystem } from "./workspace/widerSystem.ts"
 

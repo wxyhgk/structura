@@ -1,6 +1,6 @@
 import { memo, useMemo, useState } from "react"
 import type { Molecule } from "@structura/core/types"
-import { MoleculeThumb } from "../../editor/common/MoleculeThumb.tsx"
+import { MoleculeThumb } from "../../doorUi.ts"
 import type { RdProps } from "../properties.ts"
 import { cellText, type Column, type Sort } from "../resultColumns.ts"
 import { sameRow, type Row } from "../results.ts"

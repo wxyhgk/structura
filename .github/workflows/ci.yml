@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: ["@structura/core", "@structura/markush", "@structura/engine", "@structura/ai", "@structura/rdkit", "@structura/testkit", "@structura/backend", "app"]
+        suite: ["@structura/core", "@structura/markush", "@structura/engine", "@structura/ai", "@structura/rdkit", "@structura/testkit", "@structura/backend", "@structura/markush-page", "app"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

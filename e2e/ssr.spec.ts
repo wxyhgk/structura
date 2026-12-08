@@ -8,11 +8,11 @@ import { renderToString } from "react-dom/server"
 import { rolldown } from "rolldown"
 
 // The React component as a server-rendering framework (Next.js, Remix…) uses it: the built
-// package (packages/react/dist, made by the webServer in playwright.config.ts) renders to HTML
+// package (packages/drawing/editor/dist, made by the webServer in playwright.config.ts) renders to HTML
 // in Node, then React takes that HTML over in the browser (hydration) without a mismatch.
 
 const PACKAGE = "http://127.0.0.1:25401"
-const DIST = fileURLToPath(new URL("../packages/react/dist/index.js", import.meta.url))
+const DIST = fileURLToPath(new URL("../packages/drawing/editor/dist/index.js", import.meta.url))
 const MOLFILE = "\n  methanol\n\n  2  1  0  0  0  0  0  0  0  0999 V2000\n    0.0000    0.0000    0.0000 C   0  0\n    1.5000    0.0000    0.0000 O   0  0\n  1  2  1  0\nM  END\n"
 
 /** The page (answered by the test, beside the package's files): the server's HTML, and a script that hydrates it with the same props. */

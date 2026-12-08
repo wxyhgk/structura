@@ -3,7 +3,7 @@ import { structuraAi } from '@structura/ai/server'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defaultClientConditions, defineConfig, loadEnv } from 'vite'
-import { structuraWord } from './backend/src/word.ts'
+import { structuraWord } from './server/backend/src/word.ts'
 
 export default defineConfig(({ mode }) => ({
   // "AI 填写" runs on this server, with its settings and keys from .env.local or the environment
@@ -18,8 +18,6 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     alias: {
       '@': path.resolve(import.meta.dirname, './src'),
-      // The 通式 page, from chem-structura's sources: the app's own page, not in the published package.
-      '@structura/markush-page': path.resolve(import.meta.dirname, './packages/react/src/markushPage.ts'),
     },
     // The workspace packages (@structura/*) are used from their TypeScript sources, not a built dist/.
     conditions: ['structura-source', ...defaultClientConditions],

@@ -4,14 +4,15 @@
     { "path": "./tsconfig.app.json" },
     { "path": "./tsconfig.node.json" },
     { "path": "./tsconfig.test.json" },
-    { "path": "./packages/core" },
-    { "path": "./packages/markush" },
-    { "path": "./packages/rdkit" },
-    { "path": "./packages/ai" },
-    { "path": "./packages/engine" },
+    { "path": "./packages/core/model" },
+    { "path": "./packages/core/markush" },
+    { "path": "./packages/core/rdkit" },
+    { "path": "./server/ai" },
+    { "path": "./packages/drawing/engine" },
     { "path": "./packages/testkit" },
-    { "path": "./backend" },
-    { "path": "./packages/react" }
+    { "path": "./server/backend" },
+    { "path": "./packages/drawing/editor" },
+    { "path": "./packages/patent" }
   ],
   "compilerOptions": {
     "paths": {

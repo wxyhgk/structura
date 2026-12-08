@@ -2,7 +2,7 @@
 # kept anywhere: npm trusts this workflow of this repository (Trusted Publishing, set up once in
 # the package's settings on npmjs.com), and records where each version was built (provenance).
 #
-# To release: set "version" in packages/react/package.json, merge to master, then
+# To release: set "version" in packages/drawing/editor/package.json, merge to master, then
 #   git tag chem-structura@<version> && git push origin chem-structura@<version>
 name: Release
 
@@ -36,9 +36,9 @@ jobs:
       - name: The tag names the version in package.json, on a commit that is on master
         run: |
           tagged="${GITHUB_REF_NAME#chem-structura@}"
-          declared="$(node -p "require('./packages/react/package.json').version")"
+          declared="$(node -p "require('./packages/drawing/editor/package.json').version")"
           if [ "$tagged" != "$declared" ]; then
-            echo "::error::tag says $tagged but packages/react/package.json says $declared"; exit 1
+            echo "::error::tag says $tagged but packages/drawing/editor/package.json says $declared"; exit 1
           fi
           git fetch origin master
           if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/master; then

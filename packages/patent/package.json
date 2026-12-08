@@ -1,0 +1,31 @@
+{
+  "name": "@structura/markush-page",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Structura 的专利绘图页（通式页）：变量和候选项、批量生成的结果表、导出（SDF、SMILES、CSV、ChemDraw、Word）、模板库。建在绘图页（chem-structura）之上，只经它的正门 door.ts、doorUi.ts 使用；不随 chem-structura 发布。",
+  "type": "module",
+  "exports": {
+    ".": {
+      "structura-source": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --conditions=structura-source --test \"tests/**/*.test.ts\"",
+    "tokens": "node --experimental-strip-types --conditions=structura-source scripts/theme-tokens.ts"
+  },
+  "dependencies": {
+    "@rdkit/rdkit": "2026.3.6",
+    "@structura/ai": "*",
+    "@structura/core": "*",
+    "@structura/markush": "*",
+    "chem-structura": "*",
+    "lucide-react": "^1.48.0"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "@structura/testkit": "*"
+  }
+}

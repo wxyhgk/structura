@@ -13,34 +13,14 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url))
 const env = (mode = "development"): ConfigEnv => ({ mode, command: "serve", isSsrBuild: false, isPreview: false })
 const resolved = (mode?: string): UserConfig => (config as UserConfigFnObject)(env(mode))
 
-test("the plugins: the API under the base first, then React, Tailwind, and the server's AI and Word", () => {
+test("the plugins: React first, then Tailwind, and the server's AI and Word", () => {
   const plugins = (resolved().plugins as Plugin[]).flat().filter(Boolean)
   const names = plugins.map((plugin) => plugin.name)
-  assert.equal(names[0], "structura-api-under-base")
+  assert.ok(names[0].includes("react"), names[0])
   assert.ok(names.includes("structura-ai"))
   assert.ok(names.includes("structura-word"))
-  assert.ok(names.some((name) => name.includes("react")), "the React plugin")
   assert.ok(names.some((name) => name.includes("tailwind")), "the Tailwind plugin")
   assert.ok(names.indexOf("structura-ai") < names.indexOf("structura-word"))
-})
-
-type Middleware = (request: { url?: string }, response: unknown, next: () => void) => void
-/** Starts the first plugin's dev server hook against a server at `base`, and returns what the page's request becomes. */
-function through(base: string, url: string): string | undefined {
-  const plugin = (resolved().plugins as Plugin[]).flat().filter(Boolean)[0] as Plugin & { configureServer(server: unknown): void }
-  const used: Middleware[] = []
-  plugin.configureServer({ config: { base }, middlewares: { use: (handle: Middleware) => used.push(handle) } })
-  const request = { url }
-  for (const handle of used) handle(request, {}, () => {})
-  return request.url
-}
-
-test("under another base the API's address is answered as /api/…, and at / nothing is touched", () => {
-  assert.equal(through("/retainnote-apps/structura/", "/retainnote-apps/structura/api/fill"), "/api/fill")
-  assert.equal(through("/retainnote-apps/structura/", "/retainnote-apps/structura/api/templates?x=1"), "/api/templates?x=1")
-  assert.equal(through("/retainnote-apps/structura/", "/retainnote-apps/structura/markush.html"), "/retainnote-apps/structura/markush.html", "a page is not the API")
-  assert.equal(through("/retainnote-apps/structura/", "/api/fill"), "/api/fill")
-  assert.equal(through("/", "/api/fill"), "/api/fill")
 })
 
 test("the workspace packages are used from their sources, and the site's own imports are found", () => {

@@ -1,10 +1,10 @@
-"""Regenerates packages/core/src/elements/isotopes.ts, the isotope masses formula.ts and
+"""Regenerates packages/core/model/src/elements/isotopes.ts, the isotope masses formula.ts and
 analysis.ts weigh atoms with: for every element RDKit knows, its most common isotope (the
 one an exact mass uses), every isotope found in nature, and the radioisotopes chemists label
 compounds with. Masses and abundances are RDKit's, so exact masses match its exactmw.
 
     python3 -m venv .venv && .venv/bin/pip install rdkit
-    .venv/bin/python scripts/rdkit-isotopes.py > packages/core/src/elements/isotopes.ts
+    .venv/bin/python scripts/rdkit-isotopes.py > packages/core/model/src/elements/isotopes.ts
 """
 import rdkit
 from rdkit import Chem

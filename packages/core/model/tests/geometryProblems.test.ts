@@ -131,7 +131,7 @@ function shipped(): Array<[string, Drawing]> {
     add(`${name} on benzene`, [{ op: "add_ring", at: { x: 0, y: 0 }, kind: "benzene" }, { op: "add_recipe", to: 1, name }])
   }
   // The test files, but for the one made crowded on purpose.
-  for (const dir of [new URL("./fixtures/", import.meta.url), new URL("../../../e2e/fixtures/", import.meta.url)]) {
+  for (const dir of [new URL("./fixtures/", import.meta.url), new URL("../../../../e2e/fixtures/", import.meta.url)]) {
     for (const file of readdirSync(dir).filter((name) => name !== "crowded.mol")) {
       const text = readFileSync(new URL(file, dir), "utf8")
       if (/\.(sdf|mol)$/.test(file)) readSdf(text).forEach((record, index) => out.push([`${file} record ${index + 1}`, { ...emptyDrawing(), molecule: record.mol }]))

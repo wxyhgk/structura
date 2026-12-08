@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "tsBuildInfoFile": "../../node_modules/.tmp/tsconfig.core.tsbuildinfo",
+    "tsBuildInfoFile": "../../../node_modules/.tmp/tsconfig.core.tsbuildinfo",
     "target": "es2023",
     // DOM only for draw/measure.ts, which measures label text with a canvas when there is one.
     "lib": ["ES2023", "DOM"],

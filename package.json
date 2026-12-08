@@ -12,7 +12,7 @@
     "build": "tsc -b && NODE_OPTIONS=--conditions=structura-source vite --configLoader native build",
     "lint": "oxlint --deny-warnings",
     "typecheck": "tsc -b",
-    "test": "node --experimental-strip-types --conditions=structura-source --import ./tests/support/alias.ts --test \"tests/**/*.test.ts\" \"packages/*/tests/**/*.test.ts\" \"backend/tests/**/*.test.ts\"",
+    "test": "node --experimental-strip-types --conditions=structura-source --import ./tests/support/alias.ts --test \"tests/**/*.test.ts\" \"packages/*/tests/**/*.test.ts\" \"packages/*/*/tests/**/*.test.ts\" \"backend/tests/**/*.test.ts\"",
     "test:app": "npm test -w chem-structura",
     "test:e2e": "playwright test -c e2e",
     "backend": "node --experimental-strip-types --conditions=structura-source backend/src/main.ts",
@@ -51,7 +51,12 @@
     "vite": "^8.3.0"
   },
   "workspaces": [
-    "packages/*",
+    "packages/core/*",
+    "packages/ai",
+    "packages/engine",
+    "packages/react",
+    "packages/patent",
+    "packages/testkit",
     "backend"
   ]
 }

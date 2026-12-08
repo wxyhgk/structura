@@ -3,14 +3,16 @@
 // are not published. Step 1: tsc emits plain declarations for everything into .types/; step 2: rolldown
 // joins them from the entry, mapping each @structura/… import to its emitted declaration.
 import { execFileSync } from "node:child_process"
-import { existsSync, readFileSync, rmSync } from "node:fs"
+import { existsSync, readFileSync, realpathSync, rmSync } from "node:fs"
 import { dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 import { rolldown } from "rolldown"
 import { dts } from "rolldown-plugin-dts"
 
 const here = dirname(dirname(fileURLToPath(import.meta.url)))
-const root = resolve(here, "../..")
+/** The repository: the nearest folder above with the workspaces' package.json. */
+let root = dirname(here)
+while (root !== dirname(root) && !JSON.parse(existsSync(join(root, "package.json")) ? readFileSync(join(root, "package.json"), "utf8") : "{}").workspaces) root = dirname(root)
 const out = join(here, ".types")
 rmSync(out, { recursive: true, force: true })
 execFileSync("npx", ["tsc", "-p", join(here, "tsconfig.build.json"), "--outDir", out], { stdio: "inherit", cwd: here })
@@ -22,7 +24,8 @@ const declarationOf = (source) => join(out, source.slice(root.length + 1).replac
 function workspaceDeclaration(id) {
   const [, name, sub] = /^@structura\/([^/]+)(\/.*)?$/.exec(id) ?? []
   if (!name) return null
-  const pkgDir = join(root, "packages", name)
+  // Wherever the package sits in the repository: its workspace link in node_modules says.
+  const pkgDir = realpathSync(join(root, "node_modules", "@structura", name))
   const exports = JSON.parse(readFileSync(join(pkgDir, "package.json"), "utf8")).exports
   const entry = exports[sub ? `.${sub}` : "."]
   const source = typeof entry === "object" ? entry["structura-source"] : null

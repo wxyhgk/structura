@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "tsBuildInfoFile": "../../node_modules/.tmp/tsconfig.rdkit.tsbuildinfo",
+    "tsBuildInfoFile": "../../../node_modules/.tmp/tsconfig.rdkit.tsbuildinfo",
     "target": "es2023",
     "lib": ["ES2023", "DOM"],
     "types": ["node"],

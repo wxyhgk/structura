@@ -15,7 +15,7 @@
 // element are listed from their dist/*.d.ts instead), each .d.ts by hash, JS sizes, the CSS
 // selectors, and which of the patent page's own Chinese sentences (found in the page's
 // sources, wherever they live) are in the built JS. Chunk names carry a content hash; it is
-// replaced by [hash] everywhere.
+// replaced by [hash] everywhere; the source paths in the .d.ts files' region comments are left out.
 //
 // Comparing allows only: a few bytes of JS size (0.5 %), a changed repository.directory, and
 // CSS rules that went away (listed, for a person to check that they belong to the patent page).
@@ -31,6 +31,8 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url))
 const PATENT_SOURCES = ["packages/patent/src", "packages/react/src/page", "packages/drawing/editor/src/page"]
 const HASH = /-[A-Za-z0-9_-]{8}(?=\.(?:js|d\.ts|js\.map)\b)/g
 const stable = (text) => text.replace(HASH, "-[hash]")
+/** A .d.ts as compared: chunk names stable, and without the source paths its "//#region <path>" comments name (like a sourcemap's sources, they say where a file was, not what it declares). */
+const declarations = (text) => stable(text).replace(/^\/\/#region .*$/gm, "//#region")
 
 const args = process.argv.slice(2)
 const flag = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined)
@@ -79,7 +81,7 @@ const dump = flag("--dump")
 for (const file of walk(dist)) {
   const name = stable(rel(file))
   if (file.endsWith(".d.ts")) {
-    const text = stable(readFileSync(file, "utf8"))
+    const text = declarations(readFileSync(file, "utf8"))
     dts[name] = createHash("sha256").update(text).digest("hex").slice(0, 16)
     if (dump) {
       mkdirSync(dirname(join(dump, name)), { recursive: true })

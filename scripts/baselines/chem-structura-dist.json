@@ -226,14 +226,14 @@
     ]
   },
   "dts": {
-    "chem.d.ts": "21c741d288a98a1f",
-    "chunks/core-[hash].d.ts": "1750a8ea167b001c",
-    "chunks/enumerate-[hash].d.ts": "bd5d2714473ffa10",
-    "chunks/rdkit-[hash].d.ts": "e79c59e6dba97fa9",
-    "chunks/validate-[hash].d.ts": "bfa715e3197ad396",
+    "chem.d.ts": "8e2f5f113c724604",
+    "chunks/core-[hash].d.ts": "f8bd38fec0863569",
+    "chunks/enumerate-[hash].d.ts": "c33d13a98ec55589",
+    "chunks/rdkit-[hash].d.ts": "29e2ff28de89433d",
+    "chunks/validate-[hash].d.ts": "25ed9690ca09138f",
     "core.d.ts": "cfd5d8e849bc7127",
     "index.d.ts": "0cd5a5a675e9bfa0",
-    "standalone.d.ts": "f4008fcd88f68238"
+    "standalone.d.ts": "3e08fe61451a9e63"
   },
   "js": {
     "chem-structura.iife.js": 965257,

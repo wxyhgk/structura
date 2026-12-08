@@ -18,7 +18,7 @@ export const WORD_PATH = "/api/word"
 export type WordConfig = { dir: string | null; python: string }
 
 const SCRIPT = ["scripts", "cli", "structura_table_to_docx.py"]
-const SIBLING = fileURLToPath(new URL("../../../chem2office", import.meta.url))
+const SIBLING = fileURLToPath(new URL("../../../../chem2office", import.meta.url))
 /** A package bigger than this is refused (a few thousand compounds' CDXML is far less). */
 const MAX_PACKAGE = 64 * 1024 * 1024
 /** chem2office takes about a second for a table; this much is surely stuck. */

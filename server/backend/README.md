@@ -23,7 +23,7 @@ npm run backend
 |---|---|---|
 | `STRUCTURA_BACKEND_PORT` | `25174` | 端口。改了它，跑 `npm run dev` 时也要设成同一个值，Vite 的转发才对得上 |
 | `STRUCTURA_BACKEND_HOST` | `127.0.0.1` | 监听地址。只在本机用就别改；没有登录，开到 `0.0.0.0` 等于谁都能改你的模板 |
-| `STRUCTURA_DB` | `backend/data/structura.db` | 数据库文件。相对路径按启动时的当前目录算；文件夹不存在会自动创建 |
+| `STRUCTURA_DB` | `server/backend/data/structura.db` | 数据库文件。相对路径按启动时的当前目录算；文件夹不存在会自动创建 |
 
 例如：
 
@@ -33,7 +33,13 @@ STRUCTURA_BACKEND_PORT=25190 STRUCTURA_DB=~/structura/templates.db npm run backe
 
 ## 数据放在哪
 
-默认在 `backend/data/structura.db`（已加进 `.gitignore`，不会被提交）。数据库开了 WAL 模式，
+默认在后端自己的文件夹下：`server/backend/data/structura.db`（已加进 `.gitignore`，不会被提交）。
+
+> 从旧目录升级：后端以前在仓库根目录的 `backend/`，默认库在 `backend/data/structura.db`。`git` 不会搬被忽略的文件，
+> 换到新目录以后旧库还在原处，但后端不会再读它，模板库看起来是空的。在仓库根目录执行一次
+> `mkdir -p server/backend && mv backend/data server/backend/data`（连同 `-wal`、`-shm` 文件）即可；后端运行时先停掉它。
+
+数据库开了 WAL 模式，
 所以运行时旁边还会有 `structura.db-wal` 和 `structura.db-shm` 两个文件，属于正常现象。
 
 表结构由 `src/db.ts` 里的迁移管理，版本号记在 `PRAGMA user_version`。旧的数据库文件打开时会自动

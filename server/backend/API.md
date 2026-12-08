@@ -31,7 +31,7 @@ Ids are UUIDs (`crypto.randomUUID()`). Times are ISO 8601 UTC.
 
 Configuration (environment): `STRUCTURA_BACKEND_PORT` (default `25174`),
 `STRUCTURA_BACKEND_HOST` (default `127.0.0.1`), `STRUCTURA_DB` (default
-`backend/data/structura.db`; the folder is created, and git-ignored).
+`server/backend/data/structura.db`; the folder is created, and git-ignored).
 
 In development Vite proxies `/api/templates` and `/api/health` to the backend, so the app
 calls same-origin paths.

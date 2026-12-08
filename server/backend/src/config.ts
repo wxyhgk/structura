@@ -7,7 +7,7 @@ export type Config = { host: string; port: number; dbPath: string }
 
 export const DEFAULT_PORT = 25174
 export const DEFAULT_HOST = "127.0.0.1"
-/** backend/data/structura.db, wherever the server is started from. */
+/** data/structura.db in the backend's own folder (server/backend/data), wherever the server is started from. */
 export const DEFAULT_DB = fileURLToPath(new URL("../data/structura.db", import.meta.url))
 
 /** The settings in `env`; throws on a port that is not one. A relative STRUCTURA_DB is taken from the working folder. */

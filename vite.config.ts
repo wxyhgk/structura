@@ -3,7 +3,7 @@ import { structuraAi } from '@structura/ai/server'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defaultClientConditions, defineConfig, loadEnv } from 'vite'
-import { structuraWord } from './backend/src/word.ts'
+import { structuraWord } from './server/backend/src/word.ts'
 
 export default defineConfig(({ mode }) => ({
   // "AI 填写" runs on this server, with its settings and keys from .env.local or the environment

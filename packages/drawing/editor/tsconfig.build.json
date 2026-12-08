@@ -19,8 +19,8 @@
       "@structura/rdkit/*": ["../../core/rdkit/src/*.ts"],
       "@structura/engine": ["../engine/src/index.ts"],
       "@structura/engine/*": ["../engine/src/*.ts"],
-      "@structura/ai": ["../../ai/src/index.ts"],
-      "@structura/ai/*": ["../../ai/src/*.ts"]
+      "@structura/ai": ["../../../server/ai/src/index.ts"],
+      "@structura/ai/*": ["../../../server/ai/src/*.ts"]
     }
   },
   "include": ["src"]

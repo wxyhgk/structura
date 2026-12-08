@@ -12,10 +12,10 @@
     "build": "tsc -b && NODE_OPTIONS=--conditions=structura-source vite --configLoader native build",
     "lint": "oxlint --deny-warnings",
     "typecheck": "tsc -b",
-    "test": "node --experimental-strip-types --conditions=structura-source --import ./tests/support/alias.ts --test \"tests/**/*.test.ts\" \"packages/*/tests/**/*.test.ts\" \"packages/*/*/tests/**/*.test.ts\" \"backend/tests/**/*.test.ts\"",
+    "test": "node --experimental-strip-types --conditions=structura-source --import ./tests/support/alias.ts --test \"tests/**/*.test.ts\" \"packages/*/tests/**/*.test.ts\" \"packages/*/*/tests/**/*.test.ts\" \"server/*/tests/**/*.test.ts\"",
     "test:app": "npm test -w chem-structura",
     "test:e2e": "playwright test -c e2e",
-    "backend": "node --experimental-strip-types --conditions=structura-source backend/src/main.ts",
+    "backend": "node --experimental-strip-types --conditions=structura-source server/backend/src/main.ts",
     "preview": "NODE_OPTIONS=--conditions=structura-source vite --configLoader native preview",
     "prepare": "git config core.hooksPath .githooks || true"
   },
@@ -54,8 +54,7 @@
     "packages/core/*",
     "packages/drawing/*",
     "packages/patent",
-    "packages/ai",
     "packages/testkit",
-    "backend"
+    "server/*"
   ]
 }

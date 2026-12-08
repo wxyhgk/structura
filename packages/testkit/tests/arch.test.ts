@@ -18,6 +18,6 @@ test("every form of import is seen", () => {
 
 test("product code never imports the testkit", () => {
   const root = fileURLToPath(new URL("../../../", import.meta.url))
-  const dirs = ["src", "packages/drawing/editor/src", "packages/patent/src", "packages/core/model/src", "packages/core/markush/src", "packages/drawing/engine/src", "packages/ai/src", "packages/core/rdkit/src"]
+  const dirs = ["src", "packages/drawing/editor/src", "packages/patent/src", "packages/core/model/src", "packages/core/markush/src", "packages/drawing/engine/src", "server/ai/src", "packages/core/rdkit/src"]
   assert.deepEqual(dirs.flatMap((dir) => forbiddenImports(join(root, dir), (spec) => !spec.startsWith("@structura/testkit")).map((line) => `${dir}/${line}`)), [])
 })

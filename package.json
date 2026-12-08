@@ -52,10 +52,9 @@
   },
   "workspaces": [
     "packages/core/*",
-    "packages/ai",
-    "packages/engine",
-    "packages/react",
+    "packages/drawing/*",
     "packages/patent",
+    "packages/ai",
     "packages/testkit",
     "backend"
   ]

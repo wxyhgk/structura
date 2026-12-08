@@ -1,6 +1,6 @@
 import { memo } from "react"
 import { displayFormula, molecularWeight, plainFormula } from "@structura/core/formula"
-import { MoleculeThumb } from "../../react/src/doorUi.ts"
+import { MoleculeThumb } from "../../drawing/editor/src/doorUi.ts"
 import { picksText, rowName, type Row } from "./results.ts"
 
 type Props = { row: Row; colorHetero: boolean; weight?: boolean; onPlace: (mol: Row["mol"]) => void }

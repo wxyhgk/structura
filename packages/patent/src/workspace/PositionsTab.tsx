@@ -1,7 +1,7 @@
 import { useMemo } from "react"
 import { repeatSkips, repeatStraddles } from "@structura/markush"
 import type { Drawing } from "@structura/core/types"
-import type { Run } from "../../../react/src/door.ts"
+import type { Run } from "../../../drawing/editor/src/door.ts"
 import { AttachmentRow } from "../AttachmentRow.tsx"
 import { GroupBracketRow } from "../GroupBracketRow.tsx"
 import { RepeatBracketRow } from "../RepeatBracketRow.tsx"

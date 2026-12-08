@@ -15,7 +15,7 @@
 
 ## 每次发布
 
-1. 改 `packages/react/package.json` 的 `version`（只修问题用 `0.3.1`；加了或改了接口用 `0.4.0`），在
+1. 改 `packages/drawing/editor/package.json` 的 `version`（只修问题用 `0.3.1`；加了或改了接口用 `0.4.0`），在
    `CHANGELOG.md` 最上面写这一版改了什么，README 里写着版本号的 CDN 地址（`chem-structura@…`）
    一起改。
 2. 本地先跑一遍（CI 也会跑）：

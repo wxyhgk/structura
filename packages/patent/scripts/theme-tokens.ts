@@ -6,7 +6,7 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import { fileURLToPath } from "node:url"
-import { darkColor } from "../../react/src/door.ts"
+import { darkColor } from "../../drawing/editor/src/door.ts"
 
 const SRC = fileURLToPath(new URL("../src/", import.meta.url))
 export const TOKENS = join(SRC, "styles", "tokens.css")

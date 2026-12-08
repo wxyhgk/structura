@@ -176,7 +176,7 @@ editor.fit()
 The editor's styles do not reach out, and the page's do not reach in: rules on tag names
 (`button { … }`), classes that share the editor's names (`.grid`, `.flex`), a root font size
 or inherited text styles leave it as it is. What still gets through: `!important` rules, and
-selectors with two ids or more. Runnable pages: [`examples/`](https://github.com/wxyhgk/structura/tree/master/packages/react/examples).
+selectors with two ids or more. Runnable pages: [`examples/`](https://github.com/wxyhgk/structura/tree/master/packages/drawing/editor/examples).
 
 ## Chemistry without the editor
 

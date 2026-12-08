@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url"
 import { HttpError, readBody, requireContentType, sendError } from "./http.ts"
 
 // 导出 Word with editable ChemDraw objects: the page sends the compound-table package that
-// 化合物表 also downloads (packages/react/src/editor/markush/compoundTable.ts), and chem2office,
+// 化合物表 also downloads (packages/patent/src/compoundTable.ts), and chem2office,
 // a Python project on this machine, turns it into a .docx. GET says whether it can now (and
 // why not); POST does it. Nothing leaves the machine.
 

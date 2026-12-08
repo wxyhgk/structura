@@ -1,7 +1,7 @@
 import type { Alternative, TemplateSite } from "@structura/markush"
-import { MoleculeThumb } from "../../../react/src/doorUi.ts"
+import { MoleculeThumb } from "../../../drawing/editor/src/doorUi.ts"
 import { inList, quickPicks, templateTitle } from "./templateSearch.ts"
-import type { Templates } from "../../../react/src/door.ts"
+import type { Templates } from "../../../drawing/editor/src/door.ts"
 
 const CHIP = "inline-flex h-7 items-center gap-1 rounded-full border border-dashed px-2.5"
 

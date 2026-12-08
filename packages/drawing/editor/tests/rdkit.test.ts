@@ -6,7 +6,7 @@ import test from "node:test"
 const normal = (version: string) => version.split(".").map((part) => String(Number(part))).join(".")
 
 test("the RDKit wasm fetched by default is the release installed with the package, which is pinned exactly", () => {
-  const installed = JSON.parse(readFileSync(new URL("../../../node_modules/@rdkit/rdkit/package.json", import.meta.url), "utf8")).version
+  const installed = JSON.parse(readFileSync(new URL("../../../../node_modules/@rdkit/rdkit/package.json", import.meta.url), "utf8")).version
   const source = readFileSync(new URL("../src/editor/rdkit.ts", import.meta.url), "utf8")
   const pinned = /RDKIT_VERSION = "([^"]+)"/.exec(source)?.[1]
   assert.equal(pinned, normal(installed))

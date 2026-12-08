@@ -1,6 +1,6 @@
 import { useState } from "react"
 import type { Template } from "@structura/markush"
-import { MoleculeThumb } from "../../../react/src/doorUi.ts"
+import { MoleculeThumb } from "../../../drawing/editor/src/doorUi.ts"
 import { describeAlternative } from "@structura/markush/wording"
 import { SITE_NAMES } from "./templateSearch.ts"
 

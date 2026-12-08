@@ -1,6 +1,6 @@
 import type { MainModule } from "@rdkit/rdkit"
 import { useEffect, useState } from "react"
-import { loadRDKit } from "../../../react/src/door.ts"
+import { loadRDKit } from "../../../drawing/editor/src/door.ts"
 
 /** RDKit as the results pane finds it: still loading, there, or not to be had (the wasm could not be fetched). */
 export type RdkitState = { state: "loading"; rdkit: null } | { state: "ready"; rdkit: MainModule } | { state: "unavailable"; rdkit: null }

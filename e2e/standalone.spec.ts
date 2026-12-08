@@ -2,8 +2,8 @@ import { expect, test, type Page } from "@playwright/test"
 import { readFile } from "node:fs/promises"
 import { fileURLToPath } from "node:url"
 
-// The publishable package on pages without React or a bundler (packages/react/examples),
-// served as plain files from packages/react, as a CDN serves it; see playwright.config.ts.
+// The publishable package on pages without React or a bundler (packages/drawing/editor/examples),
+// served as plain files from packages/drawing/editor, as a CDN serves it; see playwright.config.ts.
 const PACKAGE = "http://127.0.0.1:25401"
 
 type Handle = {

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import { builtinTemplates, type Template, type TemplateInput } from "@structura/markush"
-import { readLibrary } from "../../../react/src/editor/templates/libraryFile.ts"
+import { readLibrary } from "../../../drawing/editor/src/editor/templates/libraryFile.ts"
 import {
   aliasesFromText,
   builtinsFirst,

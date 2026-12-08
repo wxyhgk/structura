@@ -8,10 +8,10 @@
     { "path": "./packages/core/markush" },
     { "path": "./packages/core/rdkit" },
     { "path": "./packages/ai" },
-    { "path": "./packages/engine" },
+    { "path": "./packages/drawing/engine" },
     { "path": "./packages/testkit" },
     { "path": "./backend" },
-    { "path": "./packages/react" },
+    { "path": "./packages/drawing/editor" },
     { "path": "./packages/patent" }
   ],
   "compilerOptions": {

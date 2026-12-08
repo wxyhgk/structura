@@ -1,8 +1,8 @@
 import { useSyncExternalStore } from "react"
 import { atomById } from "@structura/core/molecule"
 import type { Molecule } from "@structura/core/types"
-import type { Viewport } from "../../react/src/door.ts"
-import { usePaint } from "../../react/src/door.ts"
+import type { Viewport } from "../../drawing/editor/src/door.ts"
+import { usePaint } from "../../drawing/editor/src/door.ts"
 
 /**
  * The sketch pad's sites drawn over its canvas: a ring round each site atom with its number

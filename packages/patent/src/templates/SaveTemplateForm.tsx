@@ -1,9 +1,9 @@
 import { useState } from "react"
 import type { Alternative, Template, TemplateSite } from "@structura/markush"
-import { Button } from "../../../react/src/doorUi.ts"
+import { Button } from "../../../drawing/editor/src/doorUi.ts"
 import { aliasesFromText, groupNames, SITE_NAMES } from "./templateSearch.ts"
-import { OFFLINE_NOTE, type Templates } from "../../../react/src/door.ts"
-import { composing } from "../../../react/src/door.ts"
+import { OFFLINE_NOTE, type Templates } from "../../../drawing/editor/src/door.ts"
+import { composing } from "../../../drawing/editor/src/door.ts"
 
 /** The shelf a new template goes on when the user names none. */
 export const DEFAULT_GROUP = "我的模板"

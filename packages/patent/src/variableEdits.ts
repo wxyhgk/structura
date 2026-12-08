@@ -1,6 +1,6 @@
 import { type Alternative, alternativesFromText, alternativesOf, sameAlternative, type Variable } from "@structura/markush"
 import type { Molecule } from "@structura/core/types"
-import { captureOps, type Run } from "../../react/src/door.ts"
+import { captureOps, type Run } from "../../drawing/editor/src/door.ts"
 
 const KEEP = { keepSelection: true }
 

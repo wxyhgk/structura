@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import { enumerateSteps, type EnumerateOptions, type Enumeration } from "@structura/markush"
 import type { Drawing } from "@structura/core/types"
-import { loadRDKit } from "../../react/src/door.ts"
+import { loadRDKit } from "../../drawing/editor/src/door.ts"
 import { canonicalIdentity, canonicalSmiles } from "./identity.ts"
 import { runSlice } from "./slice.ts"
 import { SLICE_MS } from "./asyncSlices.ts"

@@ -1,6 +1,6 @@
 import { useState } from "react"
-import { Button } from "../../../react/src/doorUi.ts"
-import { HelpLink } from "../../../react/src/doorUi.ts"
+import { Button } from "../../../drawing/editor/src/doorUi.ts"
+import { HelpLink } from "../../../drawing/editor/src/doorUi.ts"
 import { alternativesOf, type Template } from "@structura/markush"
 import { TemplateLibraryPanel } from "../templates/TemplateLibraryPanel.tsx"
 import { variableEdits } from "../variableEdits.ts"

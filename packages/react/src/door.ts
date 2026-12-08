@@ -17,7 +17,7 @@ export { composing } from "./editor/input/ime.ts"
 export { useOverlayMark } from "./editor/input/overlays.ts"
 
 // Drawing molecules, as the editor draws them.
-export { drawOptions } from "./editor/drawOptions.ts"
+export { drawOptions } from "./headless/drawOptions.ts"
 
 // The browser, files and RDKit.
 export { failure } from "./editor/browser.ts"

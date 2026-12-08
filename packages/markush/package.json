@@ -10,6 +10,11 @@
       "structura-source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./wording": {
+      "structura-source": "./src/wording.ts",
+      "types": "./dist/wording.d.ts",
+      "default": "./dist/wording.js"
     }
   },
   "files": [

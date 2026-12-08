@@ -15,7 +15,7 @@ import { templateFor } from "@structura/core/templates"
 import type { BondOrder, Molecule, Point, RingKind } from "@structura/core/types"
 import type { Problem } from "@structura/core/validate"
 import { levelled, smilesToMolfile } from "@structura/rdkit"
-import { drawOptions } from "./editor/drawOptions.ts"
+import { drawOptions } from "./headless/drawOptions.ts"
 
 export type { Atom, Bond, BondOrder, Group, Molecule, Point, RingKind } from "@structura/core/types"
 export type { Problem } from "@structura/core/validate"

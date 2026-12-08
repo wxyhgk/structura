@@ -1,7 +1,7 @@
 import { useState } from "react"
 import type { Template } from "@structura/markush"
 import { MoleculeThumb } from "../../doorUi.ts"
-import { describeAlternative } from "@structura/markush"
+import { describeAlternative } from "@structura/markush/wording"
 import { SITE_NAMES } from "./templateSearch.ts"
 
 const LINK = "text-(--c-1a73e8) hover:underline disabled:text-(--c-aaaaaa) disabled:no-underline"

@@ -3,7 +3,7 @@ import test from "node:test"
 import { toDocument } from "@structura/core/document"
 import { emptyDrawing } from "@structura/core/drawing"
 import { applyOps } from "@structura/core/ops"
-import { initialContent, initialMolecules, readMolText } from "../../../src/editor/imports/read.ts"
+import { initialContent, initialMolecules, readMolText } from "../../src/headless/read.ts"
 
 const ETHANOL = `ethanol
   test

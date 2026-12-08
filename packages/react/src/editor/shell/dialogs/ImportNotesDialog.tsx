@@ -1,5 +1,5 @@
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "../../../components/ui/dialog.tsx"
-import type { ImportNotes } from "../../imports/notes.ts"
+import type { ImportNotes } from "../../../headless/notes.ts"
 import { useOverlayMark } from "../../input/overlays.ts"
 
 export function ImportNotesDialog({ notes, onClose }: { notes: ImportNotes | null; onClose: () => void }) {

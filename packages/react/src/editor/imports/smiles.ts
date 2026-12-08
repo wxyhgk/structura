@@ -5,7 +5,7 @@ import type { Problem } from "@structura/core/validate"
 import { smilesFault, smilesLines, smilesRecords, type SmilesFault } from "@structura/rdkit"
 import type { MainModule } from "@rdkit/rdkit"
 import { loadRDKit } from "../rdkit.ts"
-import { importNotes } from "./notes.ts"
+import { importNotes } from "../../headless/notes.ts"
 
 /** What is wrong with a SMILES, in Chinese, from what RDKit said. */
 export function smilesFaultText(fault: SmilesFault): string {

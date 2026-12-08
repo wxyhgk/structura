@@ -3,8 +3,8 @@ import test from "node:test"
 import { readCdxml } from "@structura/core/cdxmlDocument"
 import { isVariableName } from "@structura/markush"
 import { build, label } from "@structura/testkit"
-import { drawingCdxml, drawingCdxmlFile } from "../../src/editor/cdxml.ts"
-import { drawOptions } from "../../src/editor/drawOptions.ts"
+import { drawingCdxml, drawingCdxmlFile } from "../../src/headless/cdxml.ts"
+import { drawOptions } from "../../src/headless/drawOptions.ts"
 
 const FORMULA = build([
   { op: "add_ring", at: { x: 0, y: 0 }, kind: "benzene" },

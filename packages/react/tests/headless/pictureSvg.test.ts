@@ -3,7 +3,7 @@ import test from "node:test"
 import { emptyDrawing } from "@structura/core/drawing"
 import { emptySelection } from "@structura/core/molecule"
 import type { Drawing, Molecule } from "@structura/core/types"
-import { pictureSvg } from "../../src/editor/pictureSvg.ts"
+import { pictureSvg } from "../../src/headless/pictureSvg.ts"
 
 const atom = (id: number, el: string, x: number) => ({ id, el, x, y: 0, charge: 0 })
 const molecule = {

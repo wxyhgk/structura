@@ -1,5 +1,5 @@
 import type { Enumeration } from "@structura/markush"
-import { choiceName, repeatSkipText, repeatStraddleText } from "@structura/markush"
+import { choiceName, repeatSkipText, repeatStraddleText } from "@structura/markush/wording"
 import { totalText } from "./sizeText.ts"
 
 /**

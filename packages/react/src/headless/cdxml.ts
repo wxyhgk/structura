@@ -2,7 +2,7 @@ import { toCdxml } from "@structura/core/cdxml"
 import { embedDocument } from "@structura/core/cdxmlDocument"
 import type { Drawing } from "@structura/core/types"
 import { drawOptions } from "./drawOptions.ts"
-import { definitionLines } from "@structura/markush"
+import { definitionLines } from "@structura/markush/wording"
 
 /**
  * The drawing as a ChemDraw file (CDXML), labels written as the canvas shows them and a

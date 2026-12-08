@@ -5,7 +5,7 @@ import { Button } from "../doorUi.ts"
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "../doorUi.ts"
 import type { Run } from "../door.ts"
 import { useOverlayMark } from "../door.ts"
-import { describeAlternative } from "@structura/markush"
+import { describeAlternative } from "@structura/markush/wording"
 import { useFill, type FillVariables } from "./useFill.ts"
 
 /**

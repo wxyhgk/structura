@@ -1,7 +1,7 @@
 import { BookmarkPlus } from "lucide-react"
 import type { Alternative } from "@structura/markush"
 import { MoleculeThumb } from "../../doorUi.ts"
-import { describeAlternative } from "@structura/markush"
+import { describeAlternative } from "@structura/markush/wording"
 
 /**
  * A variable's alternatives: drawn pieces as picture tiles, everything else as chips. A click

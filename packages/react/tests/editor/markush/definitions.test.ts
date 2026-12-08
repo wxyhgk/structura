@@ -2,8 +2,8 @@ import assert from "node:assert/strict"
 import test from "node:test"
 import type { Op } from "@structura/core/ops"
 import { build, label } from "@structura/testkit"
-import { drawingCdxml } from "../../../src/editor/cdxml.ts"
-import { definitionLines } from "@structura/markush"
+import { drawingCdxml } from "../../../src/headless/cdxml.ts"
+import { definitionLines } from "@structura/markush/wording"
 
 const FORMULA: Op[] = [
   { op: "add_ring", at: { x: 0, y: 0 }, kind: "benzene" },

@@ -1,7 +1,7 @@
 import { failure, writeClipboard } from "./browser.ts"
 import { downloadImage, writeImage } from "./clipboardImage.ts"
-import { drawOptions } from "./drawOptions.ts"
-import { pictureSvg } from "./pictureSvg.ts"
+import { drawOptions } from "../headless/drawOptions.ts"
+import { pictureSvg } from "../headless/pictureSvg.ts"
 import type { EditorState } from "./useEditor.ts"
 
 /**

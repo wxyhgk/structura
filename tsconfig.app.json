@@ -25,8 +25,7 @@
     "noFallthroughCasesInSwitch": true,
 
     "paths": {
-      "@/*": ["./src/*"],
-      "@structura/markush-page": ["./packages/react/src/markushPage.ts"]
+      "@/*": ["./src/*"]
     }
   },
   "include": ["src"]

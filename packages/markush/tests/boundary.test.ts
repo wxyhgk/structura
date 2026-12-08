@@ -17,7 +17,7 @@ test("core never reaches up into markush: the dependency runs one way", () => {
 })
 
 test("everything else takes generic-formula code from @structura/markush, never core's model directly", () => {
-  const users = ["src", "packages/react/src", "packages/engine/src", "packages/ai/src", "packages/rdkit/src", "backend/src"]
+  const users = ["src", "packages/react/src", "packages/patent/src", "packages/engine/src", "packages/ai/src", "packages/rdkit/src", "backend/src"]
   assert.deepEqual(users.flatMap((dir) => forbiddenImports(at(dir), (spec) => spec !== "@structura/core/markush").map((line) => `${dir}/${line}`)), [])
 })
 
@@ -25,7 +25,7 @@ test("everything else takes generic-formula code from @structura/markush, never 
 const MARKUSH_TYPES = ["Alternative", "Attachment", "BridgeName", "Choice", "GroupClass", "Proviso", "Repeat", "RingClosure", "SizeUnit", "Substituents", "Variable"]
 
 test("everything else takes the generic formula's types from @structura/markush, not core's types", () => {
-  const dirs = ["src", "tests", "packages/react/src", "packages/react/tests", "packages/engine/src", "packages/engine/tests", "packages/ai/src", "packages/ai/tests", "packages/rdkit/src", "backend/src", "backend/tests"]
+  const dirs = ["src", "tests", "packages/react/src", "packages/react/tests", "packages/patent/src", "packages/patent/tests", "packages/engine/src", "packages/engine/tests", "packages/ai/src", "packages/ai/tests", "packages/rdkit/src", "backend/src", "backend/tests"]
   const named = new RegExp(`\\b(${MARKUSH_TYPES.join("|")})\\b`)
   const offenders = dirs.flatMap((dir) =>
     sources(at(dir)).flatMap((file) =>

@@ -11,7 +11,8 @@
     { "path": "./packages/engine" },
     { "path": "./packages/testkit" },
     { "path": "./backend" },
-    { "path": "./packages/react" }
+    { "path": "./packages/react" },
+    { "path": "./packages/patent" }
   ],
   "compilerOptions": {
     "paths": {

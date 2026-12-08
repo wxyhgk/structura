@@ -26,6 +26,7 @@
     "@structura/core": "*",
     "@structura/engine": "*",
     "@structura/markush": "*",
+    "@structura/markush-page": "*",
     "@structura/rdkit": "*",
     "@tailwindcss/vite": "^4.3.3",
     "chem-structura": "*",

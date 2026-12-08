@@ -10,7 +10,7 @@
 // of the published package.
 
 // The theme.
-export { usePaint } from "./components/theme.ts"
+export { darkColor, usePaint } from "./components/theme.ts"
 
 // Typing and overlays, as the editor's shortcuts expect them.
 export { composing } from "./editor/input/ime.ts"
